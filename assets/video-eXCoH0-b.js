@@ -1,0 +1,1 @@
+import{t as e}from"./video-part-1-C_gTMsvq.js";import{t}from"./video-part-2-Dei5uuN9.js";import{t as n}from"./video-part-3-DgLR_mZ5.js";import{t as r}from"./video-part-4-BKUxpIeN.js";var i=`data:video/mp4;base64,${e}${t}${n}${r}`;export{i as videoSrc};
